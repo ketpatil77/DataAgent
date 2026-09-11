@@ -58,7 +58,6 @@
 
 ![dataagent-structure](img/dataagent-structure.png)
 
-
 ## 🚀 快速开始
 
 > 详细的安装和配置指南请参考 [📑 快速开始文档](docs/QUICK_START.md)。
@@ -66,7 +65,7 @@
 ### 1. 准备环境
 - JDK 17+
 - MySQL 5.7+
-- Node.js 16+
+- **Node.js 18+**
 
 ### 2. 启动服务
 
