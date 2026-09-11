@@ -58,7 +58,6 @@ Additionally, this project natively supports **MCP (Model Context Protocol)**, e
 
 ![dataagent-structure](img/dataagent-structure.png)
 
-
 ## Quick Start
 
 > For detailed installation and configuration guide, please refer to [Quick Start Guide](docs/QUICK_START.md).
@@ -66,7 +65,7 @@ Additionally, this project natively supports **MCP (Model Context Protocol)**, e
 ### 1. Prerequisites
 - JDK 17+
 - MySQL 5.7+
-- Node.js 16+
+- **Node.js 18+**
 
 ### 2. Start Services
 
